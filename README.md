@@ -12,8 +12,8 @@
 ---
 
 ### 🌐 Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/)
-[![Email](https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karishmamuskan4@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](linkedin.com/in/karishma-muskan-41411a224)
+[![Email](https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karishmamuskan248@gmail.com)
 
 ---
 
@@ -35,10 +35,9 @@
 ### 📊 GitHub Stats
 ![Muskan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=karishmamuskan4&show_icons=true&theme=dark)
 
----
+---### 🔥 GitHub Streak
+![GitHub Streak](https://streak-stats.demolab.com?user=karishmamuskan4&theme=dark)
 
-### 🔥 GitHub Streak
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=karishmamuskan4&theme=dark)
 
 ---
 
