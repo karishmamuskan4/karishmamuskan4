@@ -30,18 +30,6 @@
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify)
 
 ---
-
-### 📊 GitHub Stats
-![Muskan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=karishmamuskan4&show_icons=true&theme=dark)
-
----
-
-### 🔥 GitHub Streak
-![GitHub Streak](https://streak-stats.demolab.com?user=karishmamuskan4&theme=dark)
-
-
----
-
 ### 🧠 Most Used Languages
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=karishmamuskan4&layout=compact&theme=dark)
 
